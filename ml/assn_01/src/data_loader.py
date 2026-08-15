@@ -6,10 +6,6 @@ import numpy as np
 
 
 def load_and_process(dataset: str) -> Dict[str, Tuple]:
-    """
-    Loads dataset, performs 80/20 train-test split, and returns dict of
-    preprocessed feature sets: 'raw', 'minmax', 'binarized'.
-    """
     data: Any
     if dataset.lower() == "iris":
         data = load_iris()
@@ -40,14 +36,3 @@ def load_and_process(dataset: str) -> Dict[str, Tuple]:
         "minmax": (X_train_mmx, X_test_mmx, y_train, y_test),
         "binarized": (X_train_bin, X_test_bin, y_train, y_test),
     }
-
-
-if __name__ == "__main__":
-    for name in ["iris", "breast_cancer"]:
-        data_dict = load_and_process(name)
-        X_tr, X_te, y_tr, y_te = data_dict["raw"]
-        print(f"\n=== {name.upper()} DATASET ===\n")
-        print(f"feature_names: {data_dict['feature_names']}\n")
-        print(f"target_names: {data_dict['target_names']}\n")
-        print(f"Train shape: {X_tr.shape}, Test shape: {X_te.shape}\n")
-        print(f"Train: {X_tr[0]}\nTest shape: {X_te[0]}\n")

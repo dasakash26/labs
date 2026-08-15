@@ -1,6 +1,6 @@
 from sklearn.naive_bayes import GaussianNB, MultinomialNB, BernoulliNB
 from src.data_loader import load_and_process
-from src.train_and_eval import train_and_eval_classifier
+from src.evaluator import train_and_eval_classifier
 
 NB_EXPERIMENTS = [
     ("GaussianNB", GaussianNB(), "raw"),
@@ -9,7 +9,7 @@ NB_EXPERIMENTS = [
 ]
 
 
-def run_naive_bayes_experiments():
+def run_naive_bayes_models():
     all_results = []
     for dataset_name in ["iris", "breast_cancer"]:
         data_dict = load_and_process(dataset_name)
@@ -36,14 +36,3 @@ def run_naive_bayes_experiments():
             )
 
     return all_results
-
-
-if __name__ == "__main__":
-    results = run_naive_bayes_experiments()
-    for res in results:
-        print(
-            f"\n=== {res['dataset'].upper()} | {res['model_name']} ({res['feature_type']}) ==="
-        )
-        print(f"Accuracy: {res['accuracy']:.4f} | F1: {res['f1_score']:.4f}")
-        print("Confusion Matrix:\n", res["confusion_matrix"])
-

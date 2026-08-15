@@ -10,10 +10,6 @@ from sklearn.metrics import (
 def train_and_eval_classifier(
     model: Any, X_train, X_test, y_train, y_test, target_names
 ):
-    """
-    Train And Evaluate sklearn classifier model
-    """
-
     model.fit(X_train, y_train)
     y_pred = model.predict(X_test)
 
@@ -30,6 +26,6 @@ def train_and_eval_classifier(
         "f1_score": f1,
         "confusion_matrix": cm,
         "report_text": classification_report(
-            y_test, y_pred, target_names=target_names, zero_division="0"
+            y_test, y_pred, target_names=target_names, zero_division="warn"
         ),
     }
