@@ -20,7 +20,7 @@ P(x1, x2, ... | class) ≈ P(x1 | class) × P(x2 | class) × ...
 
 This does not say the features are independent across the whole dataset. Measurements can be related because they are influenced by a common class.
 
-### Example
+### Bayes example
 
 Suppose two binary features have observed values [1,0].
 
@@ -82,7 +82,7 @@ improvement = parent impurity
 
 Weighting matters because a small pure child should not outweigh a large mixed child.
 
-### Example
+### Split example
 
 A parent contains 3 A and 3 B. A candidate split creates [3 A,1 B] and [0 A,2 B]. Their Gini impurities are 0.375 and 0.
 

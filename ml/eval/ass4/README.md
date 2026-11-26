@@ -22,11 +22,11 @@ Alternate two steps: assign every point to its nearest center, then update each 
 
 Why the mean? Differentiating the sum of squared distances with respect to a center gives zero at the average. It is the representative matched to this objective.
 
-### Example
+### K-means example
 
 For [1,2,8,9], centers starting at 1 and 8 give groups [1,2] and [8,9]. Updating gives centers 1.5 and 8.5. Assignments then stay the same, and SSE is four contributions of 0.5², totaling 1.
 
-### Hyperparameters
+### K-means settings
 
 | Choice | Effect |
 | --- | --- |
@@ -87,11 +87,11 @@ Choose a radius eps and minimum neighborhood support. A **core point** has enoug
 
 Groups expand through connected core neighborhoods. This permits curved shapes without specifying k. A cluster can extend far beyond eps through a chain: eps is a neighborhood radius, not maximum cluster diameter.
 
-### Example
+### DBSCAN example
 
 For [0,0.1,0.2,5], take eps=0.15 and minimum samples=3. The point 0.1 has three neighbors including itself, so it is core. Points 0 and 0.2 are border points; 5 is noise.
 
-### Hyperparameters
+### DBSCAN settings
 
 | Choice | Effect |
 | --- | --- |

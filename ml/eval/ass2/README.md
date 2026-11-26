@@ -39,7 +39,7 @@ A kernel calculates similarity corresponding to an inner product in another feat
 | --- | --- | --- |
 | Linear | x·z | Linear boundary in the original space |
 | Polynomial | (gamma × x·z + offset)^degree | Feature interactions |
-| RBF | exp(−gamma × ||x−z||²) | Local similarity based on distance |
+| RBF | exp(−gamma × ‖x−z‖²) | Local similarity based on distance |
 | Sigmoid | tanh(gamma × x·z + offset) | Nonlinear similarity, sensitive to settings |
 
 For squared distance 4, gamma 0.05 gives RBF similarity about 0.819; gamma 0.5 gives 0.135. Larger gamma makes influence more local. Large gamma together with a large C can produce a highly intricate boundary.

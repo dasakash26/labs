@@ -3,6 +3,7 @@ name = "ml"
 version = "0.1.0"
 requires-python = ">=3.11.12"
 dependencies = [
+    "hmmlearn>=0.3.3",
     "kmedoids>=0.5.5",
     "matplotlib>=3.11.2",
     "numpy>=2.4.6",
@@ -10,6 +11,9 @@ dependencies = [
     "scikit-learn>=1.9.1",
     "scipy>=1.17.1",
     "seaborn>=0.13.2",
+    "torch>=2.15.0",
+    "torchvision>=0.29.2",
+    "xlrd>=2.0.2",
 ]
 
 [dependency-groups]
