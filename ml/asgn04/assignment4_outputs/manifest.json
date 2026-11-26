@@ -1,0 +1,74 @@
+{
+  "student": "Akash Das",
+  "roll": "002311001087",
+  "assignment": 4,
+  "seed": 42,
+  "restarts": 20,
+  "python": "3.13.16",
+  "numpy": "2.1.3",
+  "scipy": "1.16.3",
+  "sklearn": "1.6.1",
+  "pandas": "2.2.3",
+  "matplotlib": "3.10.0",
+  "datasets": {
+    "iris": {
+      "samples": 150,
+      "features": 4,
+      "feature_names": [
+        "sepal length (cm)",
+        "sepal width (cm)",
+        "petal length (cm)",
+        "petal width (cm)"
+      ],
+      "class_names": [
+        "setosa",
+        "versicolor",
+        "virginica"
+      ],
+      "class_counts": [
+        50,
+        50,
+        50
+      ],
+      "missing": 0
+    },
+    "wine": {
+      "samples": 178,
+      "features": 13,
+      "feature_names": [
+        "alcohol",
+        "malic_acid",
+        "ash",
+        "alcalinity_of_ash",
+        "magnesium",
+        "total_phenols",
+        "flavanoids",
+        "nonflavanoid_phenols",
+        "proanthocyanins",
+        "color_intensity",
+        "hue",
+        "od280/od315_of_diluted_wines",
+        "proline"
+      ],
+      "class_names": [
+        "class_0",
+        "class_1",
+        "class_2"
+      ],
+      "class_counts": [
+        59,
+        71,
+        48
+      ],
+      "missing": 0
+    }
+  },
+  "primary_rows": 14,
+  "search_candidates": 288,
+  "stability_rows": 30,
+  "protocol": "Full-data descriptive clustering on standardized original features. k=3 given known benchmark class count, not learned. Density search uses only X: maximum coverage*silhouette among valid multi-cluster solutions. Labels used only after selection for evaluation. PCA used only for visualization.",
+  "accuracy": "Hungarian one-to-one cluster/class matching on non-noise contingency table, correct count divided by ALL samples; noise and unmatched clusters incorrect.",
+  "noise_policy": "External metrics include -1 as a predicted group. Internal metrics and centroid SSE/SSB exclude noise; coverage reported. SSE+SSB=SST on identical assigned subset.",
+  "source_hashes": {},
+  "provenance": "Self-contained executed Assignment 4 notebook; source embedded in code cells"
+}

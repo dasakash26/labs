@@ -1,0 +1,3 @@
+Dataset,Original features,Components for 95% variance,Reduction %
+Wine,13,10,23.076923076923073
+Digits,64,40,37.5

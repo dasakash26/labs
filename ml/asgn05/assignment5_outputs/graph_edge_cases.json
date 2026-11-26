@@ -1,0 +1,50 @@
+{
+  "already_at_goal": {
+    "status": "start_is_goal",
+    "nodes": [
+      "A"
+    ],
+    "start": "A",
+    "goal": "A",
+    "directed": false,
+    "arcs": [],
+    "step_cap": 4,
+    "weight_scale": 1.0,
+    "gamma": 1.0,
+    "runs": [],
+    "reference": {
+      "path": [
+        "A"
+      ],
+      "cost": 0.0,
+      "steps": 0
+    }
+  },
+  "unreachable": {
+    "status": "unreachable",
+    "nodes": [
+      "A",
+      "C",
+      "B"
+    ],
+    "start": "A",
+    "goal": "C",
+    "directed": true,
+    "arcs": [
+      [
+        "A",
+        "B",
+        1.0
+      ]
+    ],
+    "step_cap": 12,
+    "weight_scale": 1.0,
+    "gamma": 1.0,
+    "runs": [],
+    "reference": {
+      "path": [],
+      "cost": null,
+      "steps": null
+    }
+  }
+}

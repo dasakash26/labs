@@ -1,0 +1,110 @@
+{
+  "Wine|False|SVM Linear": {
+    "svm__C": 0.1
+  },
+  "Wine|False|SVM Polynomial": {
+    "svm__C": 2.0,
+    "svm__degree": 3
+  },
+  "Wine|False|SVM Gaussian (RBF)": {
+    "svm__C": 1.0,
+    "svm__gamma": "scale"
+  },
+  "Wine|False|SVM Sigmoid": {
+    "svm__C": 0.1,
+    "svm__gamma": "scale"
+  },
+  "Wine|False|MLP": {
+    "mlp__hidden_layer_sizes": [
+      64
+    ],
+    "mlp__learning_rate_init": 0.01,
+    "mlp__momentum": 0.8
+  },
+  "Wine|False|Random Forest": {
+    "rf__max_depth": null,
+    "rf__max_features": "sqrt",
+    "rf__n_estimators": 200
+  },
+  "Wine|True|SVM Linear": {
+    "svm__C": 0.1
+  },
+  "Wine|True|SVM Polynomial": {
+    "svm__C": 2.0,
+    "svm__degree": 3
+  },
+  "Wine|True|SVM Gaussian (RBF)": {
+    "svm__C": 1.0,
+    "svm__gamma": 0.01
+  },
+  "Wine|True|SVM Sigmoid": {
+    "svm__C": 0.1,
+    "svm__gamma": "scale"
+  },
+  "Wine|True|MLP": {
+    "mlp__hidden_layer_sizes": [
+      128
+    ],
+    "mlp__learning_rate_init": 0.001,
+    "mlp__momentum": 0.9
+  },
+  "Wine|True|Random Forest": {
+    "rf__max_depth": null,
+    "rf__max_features": "sqrt",
+    "rf__n_estimators": 200
+  },
+  "Digits|False|SVM Linear": {
+    "svm__C": 0.1
+  },
+  "Digits|False|SVM Polynomial": {
+    "svm__C": 2.0,
+    "svm__degree": 2
+  },
+  "Digits|False|SVM Gaussian (RBF)": {
+    "svm__C": 10.0,
+    "svm__gamma": 0.01
+  },
+  "Digits|False|SVM Sigmoid": {
+    "svm__C": 1.0,
+    "svm__gamma": 0.01
+  },
+  "Digits|False|MLP": {
+    "mlp__hidden_layer_sizes": [
+      64
+    ],
+    "mlp__learning_rate_init": 0.01,
+    "mlp__momentum": 0.8
+  },
+  "Digits|False|Random Forest": {
+    "rf__max_depth": 15,
+    "rf__max_features": "sqrt",
+    "rf__n_estimators": 300
+  },
+  "Digits|True|SVM Linear": {
+    "svm__C": 0.1
+  },
+  "Digits|True|SVM Polynomial": {
+    "svm__C": 2.0,
+    "svm__degree": 2
+  },
+  "Digits|True|SVM Gaussian (RBF)": {
+    "svm__C": 10.0,
+    "svm__gamma": "scale"
+  },
+  "Digits|True|SVM Sigmoid": {
+    "svm__C": 1.0,
+    "svm__gamma": 0.01
+  },
+  "Digits|True|MLP": {
+    "mlp__hidden_layer_sizes": [
+      64
+    ],
+    "mlp__learning_rate_init": 0.01,
+    "mlp__momentum": 0.8
+  },
+  "Digits|True|Random Forest": {
+    "rf__max_depth": 15,
+    "rf__max_features": "sqrt",
+    "rf__n_estimators": 300
+  }
+}

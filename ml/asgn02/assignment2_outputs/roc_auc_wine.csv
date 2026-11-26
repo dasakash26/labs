@@ -1,0 +1,7 @@
+Dataset,Classifier,Macro ROC AUC
+Wine,SVM Linear,1.0
+Wine,SVM Polynomial,0.997047191491636
+Wine,SVM Gaussian (RBF),1.0
+Wine,SVM Sigmoid,0.9995189995189996
+Wine,MLP,0.9541883014105236
+Wine,Random Forest,1.0

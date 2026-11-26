@@ -1,0 +1,5 @@
+graph,method,runs,episodes_per_run,reference_cost,goal_runs,optimal_runs,mean_successful_cost,mean_transitions,mean_training_seconds
+Undirected weighted,Tabular Q-learning,3,1200,4.0,3,3,4.0,6040.0,0.14764457599998573
+Undirected weighted,Double DQN,3,1200,4.0,3,3,4.0,5927.333333333333,5.182427105666686
+Directed weighted,Tabular Q-learning,3,1200,5.0,3,3,5.0,3376.3333333333335,0.04604368166659848
+Directed weighted,Double DQN,3,1200,5.0,3,3,5.0,3363.6666666666665,3.072555866333346

@@ -1,0 +1,29 @@
+{
+  "assignment": 5,
+  "student": "Akash Das",
+  "roll": "002311001087",
+  "started_utc": "2026-11-13T17:05:40.245030+00:00",
+  "finished_utc": "2026-11-13T17:48:19.324717+00:00",
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "device": "cpu",
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "torch": "2.14.1+cpu",
+    "gymnasium": "1.2.2",
+    "matplotlib": "3.10.0"
+  },
+  "files_sha256": {
+    "graph.json": "5967a8a247c8a099be93820312bd054898d5906ee64998b3bb97efbb33f7bbd3",
+    "graph_edge_cases.json": "fc3761daff10cc00fedb95b41fd734b4f1a08a99aafa9d6550418382c6315de1",
+    "graph_learning.png": "d61c4a049b08158e1b946abdceb5d0809c5a05a9288b7dcfef09a98f384b93cf",
+    "graph_results.csv": "57ecb24fcf9dd1d5ff8644375aa15fa2d6e615280c401b921870389e9bcbb2d5",
+    "mountain_history.csv": "258dae9cb1962dee1b362a3f2a316af765a7aea4bdb31cf8f1821fb6b1c7c5d8",
+    "mountain_learning.png": "2b81638dfe53d0849e99c5e9e1bc03edaed60eb2d67bd292778047a3e6328c5c",
+    "mountain_metrics.json": "e10983af62c20144594fd3307424d770fd29e7b6b0877507990fd1bea742067b",
+    "roulette_history.csv": "ee982e06f664ddc08222497be97a64667056b99def273a610dd3cf24c286ed6d",
+    "roulette_learning.png": "266febab6ab991ba12d74317f239e432a71185446c93ecc64e2c7a1d8a793371",
+    "roulette_metrics.json": "e1b11193b06f0d26b3f5440c953bf03cbccb26be2ce6735e20c55ac1609f6908"
+  }
+}
